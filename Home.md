@@ -1,1 +1,1 @@
-Welcome to the algorithm_basic wiki!
+# Algorithm basic Study Record
